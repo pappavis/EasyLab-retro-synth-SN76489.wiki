@@ -11,6 +11,8 @@ To use the card
  - Open example SN76489_MmlMusic
  - add line to setup()
    `FastPwmPin::enablePwmPin(3, 4000000L, 50);`
+ - Set I2C adress to 0x38 like this
+  `mxUnifiedPCF8574 unio = mxUnifiedPCF8574(0x38);`
  - Upload to arduino.
  - Have fun!
 
