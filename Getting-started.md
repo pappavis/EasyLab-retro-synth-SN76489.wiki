@@ -18,4 +18,5 @@ The 4Mhz clock signal is created using FastPWM library.
 
 TODO:
  - Fix hiss on output sound
+ - Drop the library FastPwmPin
  - Generate clock signal using 4 Mhz crystal + 2x Pf capacitors.
